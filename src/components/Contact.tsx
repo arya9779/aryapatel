@@ -29,8 +29,8 @@ export default function Contact() {
                 
                 /* Profile header */
                 #contact-linkedin .sk-profile-header {
-                    background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(5, 150, 105, 0.02)) !important;
-                    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+                    background: linear-gradient(135deg, rgba(14, 165, 233, 0.05), rgba(3, 105, 161, 0.02)) !important;
+                    border: 1px solid rgba(14, 165, 233, 0.2) !important;
                     border-radius: 16px !important;
                     padding: 24px !important;
                     margin-bottom: 24px !important;
@@ -38,13 +38,13 @@ export default function Contact() {
                 
                 /* Post items */
                 #contact-linkedin .sk-post-item {
-                    background: linear-gradient(135deg, rgba(16, 185, 129, 0.05), rgba(5, 150, 105, 0.02)) !important;
+                    background: linear-gradient(135deg, rgba(14, 165, 233, 0.05), rgba(3, 105, 161, 0.02)) !important;
                     backdrop-filter: blur(10px) !important;
-                    border: 1px solid rgba(16, 185, 129, 0.2) !important;
+                    border: 1px solid rgba(14, 165, 233, 0.2) !important;
                     border-radius: 16px !important;
                     padding: 24px !important;
                     margin-bottom: 24px !important;
-                    box-shadow: 0 8px 32px 0 rgba(16, 185, 129, 0.1) !important;
+                    box-shadow: 0 8px 32px 0 rgba(14, 165, 233, 0.1) !important;
                 }
                 
                 /* Post header */
@@ -54,7 +54,7 @@ export default function Contact() {
                 
                 /* Username */
                 #contact-linkedin .sk-post-username {
-                    color: #10b981 !important;
+                    color: #0ea5e9 !important;
                     font-weight: 600 !important;
                     font-size: 1.125rem !important;
                 }
@@ -76,13 +76,13 @@ export default function Contact() {
                 /* Read more/less links */
                 #contact-linkedin .sk-post-readmore,
                 #contact-linkedin .sk-post-readless {
-                    color: #10b981 !important;
+                    color: #0ea5e9 !important;
                     font-weight: 600 !important;
                 }
                 
                 /* Post footer */
                 #contact-linkedin .sk-post-footer {
-                    border-top: 1px solid rgba(16, 185, 129, 0.2) !important;
+                    border-top: 1px solid rgba(14, 165, 233, 0.2) !important;
                     padding-top: 16px !important;
                     margin-top: 16px !important;
                 }
@@ -105,7 +105,7 @@ export default function Contact() {
                 }
                 
                 #contact-linkedin .sk-post-share:hover svg path {
-                    fill: #10b981 !important;
+                    fill: #0ea5e9 !important;
                 }
                 
                 /* Profile image */
@@ -119,7 +119,7 @@ export default function Contact() {
                     width: 48px !important;
                     height: 48px !important;
                     border-radius: 50% !important;
-                    background: linear-gradient(135deg, #10b981, #059669) !important;
+                    background: linear-gradient(135deg, #0ea5e9, #0369a1) !important;
                     display: flex !important;
                     align-items: center !important;
                     justify-content: center !important;
@@ -147,13 +147,13 @@ export default function Contact() {
                 
                 /* LinkedIn link icon */
                 #contact-linkedin .sk-post-link svg path {
-                    fill: #10b981 !important;
+                    fill: #0ea5e9 !important;
                 }
                 
                 /* Follow button */
                 #contact-linkedin .sk-button,
                 #contact-linkedin .sk-header-follow-btn {
-                    background-color: #10b981 !important;
+                    background-color: #0ea5e9 !important;
                     color: white !important;
                     border: none !important;
                     border-radius: 8px !important;
@@ -161,16 +161,16 @@ export default function Contact() {
                 }
                 
                 #contact-linkedin .sk-button:hover {
-                    background-color: #34d399 !important;
+                    background-color: #38bdf8 !important;
                 }
                 
                 /* All links */
                 #contact-linkedin a {
-                    color: #10b981 !important;
+                    color: #0ea5e9 !important;
                 }
                 
                 #contact-linkedin a:hover {
-                    color: #34d399 !important;
+                    color: #38bdf8 !important;
                 }
             `}</style>
 
@@ -183,7 +183,7 @@ export default function Contact() {
                     className="max-w-2xl mx-auto"
                 >
                     <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-6">
-                        <span className="text-emerald-500">06.</span> Get In Touch
+                        <span className="text-sky-500">06.</span> Get In Touch
                     </h2>
 
                     <p className="text-slate-400 text-lg mb-10">
@@ -193,7 +193,7 @@ export default function Contact() {
                     <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
                         <a
                             href={`mailto:${DATA.contact.email}`}
-                            className="inline-flex items-center justify-center h-14 px-8 font-medium tracking-wide text-white transition duration-200 bg-emerald-600 rounded-lg hover:bg-emerald-700 focus:shadow-outline focus:outline-none"
+                            className="inline-flex items-center justify-center h-14 px-8 font-medium tracking-wide text-white transition duration-200 bg-sky-600 rounded-lg hover:bg-sky-700 focus:shadow-outline focus:outline-none"
                         >
                             <Mail className="w-5 h-5 mr-2" />
                             Say Hello
@@ -229,7 +229,7 @@ export default function Contact() {
                     className="mt-20 max-w-4xl mx-auto"
                 >
                     <h3 className="text-2xl font-bold text-slate-100 mb-8 flex items-center justify-center gap-3">
-                        <Linkedin className="w-6 h-6 text-emerald-500" />
+                        <Linkedin className="w-6 h-6 text-sky-500" />
                         Latest from LinkedIn
                     </h3>
 
@@ -238,14 +238,14 @@ export default function Contact() {
 
                     {/* Fallback message if widget is blocked */}
                     <noscript>
-                        <div className="text-center p-8 border border-emerald-500/20 rounded-xl bg-emerald-500/5">
+                        <div className="text-center p-8 border border-sky-500/20 rounded-xl bg-sky-500/5">
                             <p className="text-slate-400 mb-4">
                                 LinkedIn feed is not available. Please disable your ad blocker or visit my profile directly.
                             </p>
                             <Link
                                 href={DATA.contact.linkedin}
                                 target="_blank"
-                                className="inline-flex items-center gap-2 text-emerald-400 hover:text-emerald-300 transition-colors font-medium"
+                                className="inline-flex items-center gap-2 text-sky-400 hover:text-sky-300 transition-colors font-medium"
                             >
                                 View LinkedIn Profile
                                 <ExternalLink className="w-4 h-4" />

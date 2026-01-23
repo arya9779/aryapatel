@@ -16,6 +16,13 @@ export const DATA = {
     },
     experience: [
         {
+            company: "Akkomplish USA LLC",
+            role: "Trainee Software Engineer",
+            year: "Jan 2026 - Present",
+            location: "USA",
+            highlight: "Contributing to the development of innovative software solutions, focusing on code quality and performance optimization.",
+        },
+        {
             company: "CODTECH IT SOLUTIONS",
             role: "Cybersecurity Intern",
             year: "Jun 2025",

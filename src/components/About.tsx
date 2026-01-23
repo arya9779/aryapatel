@@ -12,7 +12,7 @@ export default function About() {
                 transition={{ duration: 0.5 }}
             >
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-8">
-                    <span className="text-emerald-500">01.</span> About Me
+                    <span className="text-sky-500">01.</span> About Me
                 </h2>
                 <div className="glass-panel p-8 rounded-2xl">
                     <p className="text-slate-300 text-lg leading-relaxed">

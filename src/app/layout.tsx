@@ -24,12 +24,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang="en" className="dark scroll-smooth" suppressHydrationWarning>
       <body
         className={cn(
           inter.variable,
           jetbrainsMono.variable,
-          "antialiased bg-zinc-950 text-slate-200 font-sans selection:bg-emerald-500/30 selection:text-emerald-200"
+          "antialiased bg-[#0f172a] text-slate-200 font-sans selection:bg-sky-500/30 selection:text-sky-200"
         )}
       >
         {children}

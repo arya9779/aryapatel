@@ -12,7 +12,7 @@ export default function Experience() {
                 transition={{ duration: 0.5 }}
             >
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-12">
-                    <span className="text-emerald-500">02.</span> Experience
+                    <span className="text-sky-500">02.</span> Experience
                 </h2>
 
                 <div className="relative border-l border-zinc-800 ml-3 md:ml-6 space-y-12">
@@ -25,13 +25,13 @@ export default function Experience() {
                             transition={{ duration: 0.5, delay: index * 0.1 }}
                             className="relative pl-8 md:pl-12"
                         >
-                            <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-emerald-500 ring-4 ring-zinc-900" />
+                            <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-sky-500 ring-4 ring-zinc-900" />
 
                             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between mb-2">
                                 <h3 className="text-xl font-bold text-slate-100">
                                     {job.role}
                                 </h3>
-                                <span className="text-sm font-mono text-emerald-400 bg-emerald-400/10 px-2 py-1 rounded mt-1 sm:mt-0 w-fit">
+                                <span className="text-sm font-mono text-sky-400 bg-sky-400/10 px-2 py-1 rounded mt-1 sm:mt-0 w-fit">
                                     {job.year}
                                 </span>
                             </div>

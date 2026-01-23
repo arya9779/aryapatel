@@ -13,7 +13,7 @@ export default function Education() {
                 transition={{ duration: 0.5 }}
             >
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-12">
-                    <span className="text-emerald-500">05.</span> Education
+                    <span className="text-sky-500">05.</span> Education
                 </h2>
 
                 <motion.div
@@ -21,10 +21,10 @@ export default function Education() {
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.5 }}
-                    className="glass-panel p-8 rounded-2xl border border-zinc-800 hover:border-emerald-500/50 transition-all duration-300"
+                    className="glass-panel p-8 rounded-2xl border border-zinc-800 hover:border-sky-500/50 transition-all duration-300"
                 >
                     <div className="flex items-start gap-6">
-                        <div className="p-4 rounded-lg bg-emerald-500/10 text-emerald-500">
+                        <div className="p-4 rounded-lg bg-sky-500/10 text-sky-500">
                             <GraduationCap className="w-8 h-8" />
                         </div>
                         <div className="flex-1">
@@ -32,7 +32,7 @@ export default function Education() {
                                 <h3 className="text-2xl font-bold text-slate-100">
                                     {DATA.education.degree}
                                 </h3>
-                                <span className="text-sm font-mono text-emerald-400 bg-emerald-400/10 px-3 py-1 rounded mt-2 sm:mt-0 w-fit">
+                                <span className="text-sm font-mono text-sky-400 bg-sky-400/10 px-3 py-1 rounded mt-2 sm:mt-0 w-fit">
                                     {DATA.education.year}
                                 </span>
                             </div>
@@ -40,7 +40,7 @@ export default function Education() {
                                 {DATA.education.institution}
                             </h4>
                             <p className="text-slate-300">
-                                <span className="text-emerald-400 font-semibold">Focus:</span> {DATA.education.focus}
+                                <span className="text-sky-400 font-semibold">Focus:</span> {DATA.education.focus}
                             </p>
                         </div>
                     </div>

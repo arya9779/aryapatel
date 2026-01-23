@@ -16,8 +16,8 @@ const skillCategories = [
         title: "Cloud & Infrastructure",
         icon: Cloud,
         skills: DATA.skills.cloud,
-        color: "emerald",
-        gradient: "from-emerald-500/20 to-emerald-500/5"
+        color: "sky",
+        gradient: "from-sky-500/20 to-sky-500/5"
     },
     {
         title: "DevOps & CI/CD",
@@ -87,7 +87,7 @@ export default function Skills() {
                 {particles.map((particle) => (
                     <motion.div
                         key={particle.id}
-                        className="absolute rounded-full bg-emerald-500/30"
+                        className="absolute rounded-full bg-sky-500/30"
                         style={{
                             left: `${particle.x}%`,
                             top: `${particle.y}%`,
@@ -118,7 +118,7 @@ export default function Skills() {
                 className="relative z-10"
             >
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-100 mb-12">
-                    <span className="text-emerald-500">03.</span> Tech Stack
+                    <span className="text-sky-500">03.</span> Tech Stack
                 </h2>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

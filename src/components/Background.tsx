@@ -76,16 +76,15 @@ export default function Background() {
             `}</style>
 
             <div className="fixed inset-0 z-0 pointer-events-none overflow-hidden">
-                {/* Base dark background */}
-                <div className="absolute inset-0 bg-zinc-950" />
+                <div className="absolute inset-0 bg-[#0f172a]" />
 
                 {/* Tiny Grid Pattern - Much smaller squares */}
                 <div
                     className="absolute inset-0 opacity-[0.04]"
                     style={{
                         backgroundImage: `
-                            linear-gradient(#10b981 0.5px, transparent 0.5px),
-                            linear-gradient(to right, #10b981 0.5px, transparent 0.5px)
+                            linear-gradient(#0ea5e9 0.5px, transparent 0.5px),
+                            linear-gradient(to right, #0ea5e9 0.5px, transparent 0.5px)
                         `,
                         backgroundSize: '20px 20px'
                     }}
@@ -96,8 +95,8 @@ export default function Background() {
                     className="absolute inset-0 opacity-[0.02]"
                     style={{
                         backgroundImage: `
-                            linear-gradient(#06b6d4 0.5px, transparent 0.5px),
-                            linear-gradient(to right, #06b6d4 0.5px, transparent 0.5px)
+                            linear-gradient(#0284c7 0.5px, transparent 0.5px),
+                            linear-gradient(to right, #0284c7 0.5px, transparent 0.5px)
                         `,
                         backgroundSize: '10px 10px'
                     }}
@@ -115,10 +114,10 @@ export default function Background() {
                                 width: `${orb.size}px`,
                                 height: `${orb.size}px`,
                                 background: i % 3 === 0
-                                    ? 'radial-gradient(circle, rgba(16, 185, 129, 0.15), transparent)'
+                                    ? 'radial-gradient(circle, rgba(14, 165, 233, 0.15), transparent)'
                                     : i % 3 === 1
-                                        ? 'radial-gradient(circle, rgba(6, 182, 212, 0.1), transparent)'
-                                        : 'radial-gradient(circle, rgba(5, 150, 105, 0.12), transparent)',
+                                        ? 'radial-gradient(circle, rgba(2, 132, 199, 0.1), transparent)'
+                                        : 'radial-gradient(circle, rgba(3, 105, 161, 0.12), transparent)',
                                 '--duration': `${orb.duration}s`,
                                 '--delay': `${orb.delay}s`,
                             } as React.CSSProperties}
@@ -127,10 +126,10 @@ export default function Background() {
                 </div>
 
                 {/* Main radial gradient - larger and more prominent */}
-                <div className="absolute inset-0 bg-[radial-gradient(circle_1000px_at_50%_300px,#10b98120,transparent)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_1000px_at_50%_300px,#0ea5e920,transparent)]" />
 
                 {/* Secondary radial gradient from bottom */}
-                <div className="absolute inset-0 bg-[radial-gradient(circle_800px_at_50%_100%,#05966915,transparent)]" />
+                <div className="absolute inset-0 bg-[radial-gradient(circle_800px_at_50%_100%,#0369a115,transparent)]" />
 
                 {/* Enhanced stars/particles */}
                 <div className="absolute inset-0">
@@ -144,13 +143,13 @@ export default function Background() {
                                 width: `${star.width}px`,
                                 height: `${star.height}px`,
                                 background: i % 4 === 0
-                                    ? 'rgba(16, 185, 129, 0.4)'
+                                    ? 'rgba(14, 165, 233, 0.4)'
                                     : i % 4 === 1
-                                        ? 'rgba(6, 182, 212, 0.3)'
+                                        ? 'rgba(2, 132, 199, 0.3)'
                                         : i % 4 === 2
-                                            ? 'rgba(5, 150, 105, 0.35)'
+                                            ? 'rgba(3, 105, 161, 0.35)'
                                             : 'rgba(255, 255, 255, 0.2)',
-                                boxShadow: i % 3 === 0 ? `0 0 ${star.width * 2}px rgba(16, 185, 129, 0.5)` : 'none',
+                                boxShadow: i % 3 === 0 ? `0 0 ${star.width * 2}px rgba(14, 165, 233, 0.5)` : 'none',
                                 animationDuration: `${star.animationDuration}s`,
                                 animationDelay: `${star.animationDelay}s`
                             }}
@@ -167,8 +166,8 @@ export default function Background() {
                 />
 
                 {/* Corner accents */}
-                <div className="absolute top-0 left-0 w-96 h-96 bg-emerald-500/5 blur-3xl rounded-full -translate-x-1/2 -translate-y-1/2" />
-                <div className="absolute bottom-0 right-0 w-96 h-96 bg-cyan-500/5 blur-3xl rounded-full translate-x-1/2 translate-y-1/2" />
+                <div className="absolute top-0 left-0 w-96 h-96 bg-sky-500/5 blur-3xl rounded-full -translate-x-1/2 -translate-y-1/2" />
+                <div className="absolute bottom-0 right-0 w-96 h-96 bg-blue-500/5 blur-3xl rounded-full translate-x-1/2 translate-y-1/2" />
 
                 {/* Noise texture overlay */}
                 <div

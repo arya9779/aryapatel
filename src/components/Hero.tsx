@@ -38,7 +38,7 @@ const Typewriter = ({ text, speed = 50 }: { text: string; speed?: number }) => {
             <motion.span
                 animate={{ opacity: [0, 1, 0] }}
                 transition={{ repeat: Infinity, duration: 0.8 }}
-                className="inline-block w-[2px] h-[1em] bg-emerald-500 ml-1 align-middle"
+                className="inline-block w-[2px] h-[1em] bg-sky-500 ml-1 align-middle"
             />
         </span>
     );
@@ -62,7 +62,7 @@ export default function Hero() {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.2 }}
-                    className="text-xl md:text-3xl text-emerald-400 font-mono mb-6 min-h-[6rem] md:min-h-0 overflow-visible w-full max-w-4xl"
+                    className="text-xl md:text-3xl text-sky-400 font-mono mb-6 min-h-[6rem] md:min-h-0 overflow-visible w-full max-w-4xl"
                 >
                     <Typewriter text={DATA.hero.subhead} />
                 </motion.div>
@@ -83,7 +83,7 @@ export default function Hero() {
                     className="flex flex-wrap gap-4"
                 >
                     <Link href={DATA.hero.cta.primary.href}>
-                        <MagnetButton className="group relative inline-flex h-12 items-center justify-center overflow-hidden rounded-md bg-emerald-600 px-8 font-medium text-white transition-all duration-300 hover:bg-emerald-700 focus:outline-none focus:ring-2 focus:ring-emerald-400 focus:ring-offset-2 focus:ring-offset-zinc-900">
+                        <MagnetButton className="group relative inline-flex h-12 items-center justify-center overflow-hidden rounded-md bg-sky-600 px-8 font-medium text-white transition-all duration-300 hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-400 focus:ring-offset-2 focus:ring-offset-zinc-900">
                             <span className="mr-2">{DATA.hero.cta.primary.text}</span>
                             <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                         </MagnetButton>
@@ -119,11 +119,11 @@ export default function Hero() {
                             repeat: Infinity,
                             ease: "linear"
                         }}
-                        className="absolute inset-0 rounded-full bg-gradient-to-r from-emerald-500 via-cyan-500 to-emerald-500 blur-xl opacity-50"
+                        className="absolute inset-0 rounded-full bg-gradient-to-r from-sky-500 via-cyan-500 to-sky-500 blur-xl opacity-50"
                     />
 
                     {/* Image container */}
-                    <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-emerald-500/50 shadow-2xl shadow-emerald-500/20">
+                    <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-sky-500/50 shadow-2xl shadow-sky-500/20">
                         <img
                             src="/profile.jpg"
                             alt="Arya Patel"

@@ -7,6 +7,7 @@ import Education from "@/components/Education";
 import Contact from "@/components/Contact";
 import Navbar from "@/components/Navbar";
 import Background from "@/components/Background";
+// import Feature108Demo from "@/components/Feature108Demo";
 
 export default function Home() {
   return (
@@ -22,6 +23,8 @@ export default function Home() {
         <Projects />
         <Education />
         <Contact />
+        {/* Uncomment to add Feature108 component: */}
+        {/* <Feature108Demo /> */}
       </div>
     </main>
   );
